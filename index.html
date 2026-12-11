@@ -340,6 +340,15 @@ dialog .close{position:absolute;top:8px;right:8px;background:var(--surface);colo
 .final .where{margin-top:20px;font-size:var(--s-sm);color:color-mix(in srgb,var(--on-deep) 72%,transparent)}
 @media (max-width:860px){.final-grid{grid-template-columns:1fr}.final .choice{grid-template-columns:1fr}}
 
+.ny{margin-top:20px}
+.ny-card{display:grid;grid-template-columns:1fr auto;gap:20px 32px;align-items:center;background:var(--beet-soft);border:1px solid color-mix(in srgb,var(--beet) 30%,transparent);border-radius:22px;padding:22px 28px}
+.ny-card .eyebrow{color:var(--beet)}
+.ny-card h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin-top:6px}
+.ny-card p.ny-text{margin-top:8px;color:var(--muted);font-size:var(--s-sm);max-width:620px}
+.ny-buy{display:grid;justify-items:center;gap:8px;text-align:center}
+.ny-buy .price{font-family:var(--f-display);font-size:1.9rem;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.ny-buy small{font-size:var(--s-xs);color:var(--muted)}
+@media (max-width:720px){.ny-card{grid-template-columns:1fr;padding:20px}.ny-buy{justify-items:start;text-align:left}}
 footer{padding-block:32px;color:var(--muted);font-size:var(--s-xs)}
 footer .wrap{display:grid;gap:10px}
 </style>
@@ -361,6 +370,22 @@ footer .wrap{display:grid;gap:10px}
 </header>
 
 <main id="top">
+  <!-- Новогоднее предложение -->
+  <div class="wrap ny">
+    <a class="ny-card" href="plan.html" style="text-decoration:none;color:inherit">
+      <div>
+        <p class="eyebrow">🎄 Новогоднее предложение</p>
+        <h2>«Готовый план по&nbsp;часам»: праздник без тяжёлого утра</h2>
+        <p class="ny-text">Что есть, пить и принимать до, во время и после праздника. Аптечка в трёх вариантах, меню на утро, чек-лист по датам и шпаргалка в телефон. PDF, 19 страниц.</p>
+      </div>
+      <div class="ny-buy">
+        <span class="price">990 ₽</span>
+        <span class="btn">Купить план</span>
+        <small>корпоративы, Новый год, дни рождения</small>
+      </div>
+    </a>
+  </div>
+
   <!-- 1. Герой -->
   <div class="wrap hero">
     <div>
